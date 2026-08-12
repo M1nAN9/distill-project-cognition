@@ -1,0 +1,4 @@
+interface:
+  display_name: "项目认知蒸馏"
+  short_description: "从成熟项目中发现真实工程问题与实际应对"
+  default_prompt: "使用 $distill-project-cognition 从这个项目中蒸馏真实工程问题、实际应对，以及便于继续联想和检索的举例与关联入口。"
